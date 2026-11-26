@@ -10,7 +10,7 @@ It uses **SmolVLM-500M-Instruct** fine-tuned with **LoRA** to reason about three
 
 The whole project is built to run on a small GPU with a local model (**GTX 1650, 4 GB VRAM**).
 
----
+--- 
 
 ## How it works
 
